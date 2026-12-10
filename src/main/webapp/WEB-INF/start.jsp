@@ -1,12 +1,13 @@
+<%@ page language="java" contentType="text/html; charset=UTF-8"
+    pageEncoding="UTF-8"%>
 <!DOCTYPE html>
-<html lang="ja">
+<html>
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ポケモン御三家 ランダム抽選ツール</title>
+<meta charset="UTF-8">
+<title>ポケモン御三家 ランダム抽選ツール</title>
 </head>
 <body>
-  <div class="container">
+	<div class="container">
     <header>
       <h1>🔴 ポケモン御三家 ランダム抽選ツール</h1>
       <p>タイプとタイトルのみで絞り込める御三家専用の抽選ジェネレーター</p>
@@ -58,6 +59,7 @@
           </div>
         </div>
       </div>
+	  </section>
 
     <!-- 抽選結果 -->
     <section class="panel" id="resultPanel" style="display: none;">
@@ -66,7 +68,6 @@
       </div>
       <div class="result-grid" id="resultGrid"></div>
     </section>
-
-  </div>
+	
 </body>
 </html>
