@@ -1,4 +1,4 @@
-package dao;
+package DAO;
 
 import java.sql.Connection;
 import java.sql.DriverManager;
@@ -36,6 +36,11 @@ public class PokemonDao {
 			while(rs.next()) {
 				pokemon p=new pokemon();
 				p.setName(rs.getString("pokemonName"));
+				p.setType(rs.getString("typeName"));
+				p.setType2(rs.getString("secoundTypeName"));
+				p.setTitle(rs.getString("titleName"));
+				p.setArea(rs.getString("areaName"));
+				p.setSedai(rs.getInt("titleNumber"));
 				pokemonList.add(p);
 			}
 			return pokemonList;
@@ -46,7 +51,6 @@ public class PokemonDao {
 			e.printStackTrace();
 			return null;
 		} finally {
-			// データベースから切断する
 			if (con != null) {
 				try {
 					con.close();

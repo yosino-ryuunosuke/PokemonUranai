@@ -1,7 +1,7 @@
 package DTO;
 
 public class pokemon {
-	private String name,type,type2,area;
+	private String name,type,type2,area,title;
 	private int sedai;
 	public String getName() {
 		return name;
@@ -32,5 +32,11 @@ public class pokemon {
 	}
 	public void setSedai(int sedai) {
 		this.sedai = sedai;
+	}
+	public String getTitle() {
+		return title;
+	}
+	public void setTitle(String title) {
+		this.title = title;
 	}
 }
