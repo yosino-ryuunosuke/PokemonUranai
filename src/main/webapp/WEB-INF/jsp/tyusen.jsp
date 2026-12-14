@@ -58,6 +58,12 @@
             </label>
           </div>
         </div>
+        
+        <form action="/WEB-INF/jsp/tyusen.jsp" method="post">
+			<button type="submit" class="btn btn-primary btn-lg w-100 fw-bold">
+				抽選スタート
+			</button>
+		</form>
       </div>
 	  </section>
 
